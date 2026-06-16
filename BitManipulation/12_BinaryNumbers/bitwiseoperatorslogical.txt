@@ -1,0 +1,24 @@
+Bin manipulation algorithmically manipulates bits or other data shorter than a
+word
+
+Common tasks for bit manip:
+
+low level device control
+error detection
+correction algs
+data compression
+encryption algs
+optimization
+
+Bitwise operation -> substantially faster than division, several times faster
+than multiplication and sometimes is significantly faster than addition 
+
+Use Case:
+bit operations can be on any it value in c
+int, short, long, long long, signed, unsigned
+can be done on chars but not on floating-point
+
+Bitmask is data used for bitwise operations
+
+SO, you could use an int to store a bunch of data about a person into each
+individual bit (rather than pushing the data into individual variables)

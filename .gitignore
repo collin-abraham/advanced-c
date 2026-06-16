@@ -1,0 +1,15 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.out
+
+# Editor backup and swap files
+*~
+*.c~
+*.un~
+*.swp
+*.swo
+
+# Build directories
+build/
